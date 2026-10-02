@@ -1,11 +1,12 @@
 export const colors = {
     background: "#fff9e3",
     foreground: "#081126",
-    card: "#fff8e7",
+    card: "#212703",
     muted: "#f6eecf",
     mutedForeground: "rgba(0, 0, 0, 0.6)",
     primary: "#081126",
-    accent: "#ea7a53",
+    accent: "#3E16FC",
+    button: "#D4FC16",
     border: "rgba(0, 0, 0, 0.1)",
     success: "#16a34a",
     destructive: "#dc2626",
@@ -38,7 +39,7 @@ export const components = {
     tabBar: {
         height: spacing[18],
         horizontalInset: spacing[5],
-        radius: spacing[8],
+        radius: spacing[0],
         iconFrame: spacing[12],
         itemPaddingVertical: spacing[2],
     },

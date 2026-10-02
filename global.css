@@ -7,22 +7,17 @@
 @theme {
     --color-background: #fff9e3;
     --color-foreground: #081126;
-    --color-card: #fff8e7;
+    --color-card: #212703;
     --color-muted: #f6eecf;
     --color-muted-foreground: rgba(0, 0, 0, 0.6);
     --color-primary: #081126;
-    --color-accent: #ea7a53;
+    --color-accent: #3E16FC;
+    --color-button: #D4FC16;
     --color-border: rgba(0, 0, 0, 0.1);
     --color-success: #16a34a;
     --color-destructive: #dc2626;
     --color-subscription: #8fd1bd;
-
-    --fonts-sans: sans-regular;
-    --fonts-sans-light: sans-light;
-    --fonts-sans-medium: sans-medium;
-    --fonts-sans-semibold: sans-semibold;
-    --fonts-sans-bold: sans-bold;
-    --fonts-sans-extrabold: sans-extrabold;
+    --color-button:#D4FC16;
 
     --spacing-0: 0px;
     --spacing-1: 4px;
@@ -62,7 +57,7 @@
     }
 
     .tabs-active {
-        @apply bg-accent;
+        @apply bg-button;
     }
 
     .tabs-glyph {
@@ -85,12 +80,20 @@
         @apply ml-4 text-2xl font-sans-bold text-primary;
     }
 
+    .home-user-subtitle {
+        @apply ml-4 text-sm font-sans-medium text-muted-foreground;
+    }
+
     .home-add-icon {
         @apply size-12;
     }
 
     .home-balance-card {
-        @apply my-2.5 min-h-50 justify-between gap-5 rounded-bl-4xl rounded-tr-4xl bg-accent p-6;
+    @apply my-4.5 justify-between gap-5 rounded-[45px] bg-card p-6;
+}
+
+    .home-round {
+        @apply my-4.5 flex-row h-[15%] justify-between gap-5 rounded-[45px] bg-card p-10;
     }
 
     .home-balance-label {
